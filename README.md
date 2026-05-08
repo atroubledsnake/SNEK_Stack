@@ -4,9 +4,9 @@ What is it you ask? It's a minimal native stack inspect utility in pure C.
 
 ## Build targets
 
-- `sstack-linux-x86_64` - Linux ELF x86_64 build
-- `sstack-macos-x86_64` - macOS Mach-O x86_64 build
-- `sstack-windows-x86_64.exe` - Windows PE x86_64 build
+- `sstackl64` - Linux ELF x86_64 build
+- `sstackm64` - macOS Mach-O x86_64 build
+- `sstack64.exe` - Windows PE x86_64 build
 
 ### Build on Windows
 
