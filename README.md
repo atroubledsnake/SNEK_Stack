@@ -29,22 +29,22 @@ clang -Os -s -o sstackm64 main.c sstack_common.c sstack_macos.c
 ## Usage
 
 ```sh
-./sstack-linux-x86_64 --pid <pid>
-./sstack-macos-x86_64 --pid <pid>
-sstack-windows-x86_64.exe --pid <pid>
+./sstackl64 --pid <pid>
+./sstackm64 --pid <pid>
+sstack64.exe --pid <pid>
 ```
 
 or without the `--pid` flag:
 
 ```sh
-./sstack-linux-x86_64 <pid>
+./sstackl64 <pid>
 # etc...
 ```
 
 there is also the `--json` flag:
 
 ```sh
-./sstack-linux-x86_64 --json [OPTIONAL: --pid] <pid>
+./sstackl64 --json [OPTIONAL: --pid] <pid>
 # etc...
 ```
 
@@ -63,8 +63,6 @@ A dump file is written as `stack_<PID>_YYYYMMDD_HHMMSS.txt` in the current direc
 But tbf, if you are already here I hope that was common knowledge.
 
 ## Notes from author
-One of my more low level tools that I am un gatekeeping, one that I'm poretty proud of too. Made it some time ago but never shared it, a shame ig, but it is what it is. You guys get to use it now, but dont excpect any updates unless you find something seriously broken.
-
-As usual I'm not the type of guy who likes to document my code so uhh, yeah sorry for some of them, but I'm too lazy to remove em. If you wanna do my job for me I would be gratefull, aka adding proper documentation.
+Needs work, will return to it in a reasonable amount of time, we have other projects to finish currently, but people will start working on it poretty soon.
 
 ### Long live freeware, ATroubledSnake
